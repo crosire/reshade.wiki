@@ -1,0 +1,8 @@
+- Add config option to change font TTF file
+- Enable optional HLSL/GLSL shader dumping in release builds
+- Support radio button controls and sliders
+- Display little info about every effect
+- Detect ALT-TAB and try to avoid shader recompiles (only technically possible for DX11 and OpenGL)
+- Only load disabled effects upon activation
+- Allow seperate sets of preprocessor defines for each effect
+- Implement some sort of shader caching to avoid duplicates
