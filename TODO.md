@@ -1,5 +1,6 @@
 - Add config option to change font TTF file
 - Enable optional HLSL/GLSL shader dumping in release builds. Separate this feature into a commandline tool in the future.
+- Allow combo box elements to have custom values instead of the fixed index assignment
 - Support radio button controls and sliders
 - Display little info about every effect
 - Detect ALT-TAB and try to avoid shader recompiles (only technically possible for DX11 and OpenGL)
@@ -8,5 +9,4 @@
 - Implement some sort of shader caching to avoid duplicates.
 - Support Vulkan
 - Support DirectX 12
-
-- Enlist aid of helpful programmer to port to Linux or Mac
+- Port to Linux or Mac maybe?
