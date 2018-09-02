@@ -1,3 +1,4 @@
+- Change default keys to: "Home" for UI, "Insert"/"End" for effect toggle?
 - Add config option to change font TTF file
 - Enable optional HLSL/GLSL shader dumping in release builds. Separate this feature into a commandline tool in the future.
 - Allow combo box elements to have custom values instead of the fixed index assignment
