@@ -1,3 +1,4 @@
+- Allow UI variable category to be closed by default
 - Change default keys to: "Home" for UI, "Insert"/"End" for effect toggle?
 - Add config option to change font TTF file
 - Enable optional HLSL/GLSL shader dumping in release builds. Separate this feature into a commandline tool in the future.
