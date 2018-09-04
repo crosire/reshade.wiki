@@ -1,5 +1,6 @@
 - Allow UI variable category to be closed by default
 - Change default keys to: "Home" for UI, "Insert"/"End" for effect toggle?
+- Put Configuration/Performance mode option next to reload button on home page
 - Add config option to change font TTF file
 - Enable optional HLSL/GLSL shader dumping in release builds. Separate this feature into a commandline tool in the future.
 - Allow combo box elements to have custom values instead of the fixed index assignment
