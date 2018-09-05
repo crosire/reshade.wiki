@@ -1,3 +1,4 @@
+- Allow vectors for annotations like "ui_min"
 - Allow UI variable category to be closed by default
 - Change default keys to: "Home" for UI, "Insert"/"End" for effect toggle?
 - Put Configuration/Performance mode option next to reload button on home page
