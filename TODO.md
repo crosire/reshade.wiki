@@ -1,15 +1,15 @@
-- Show more precise frame time on screen (two digits after the decimal point)
+- ~Show more precise frame time on screen (two digits after the decimal point)~ (fast changing numbers too distracting)
 - Allow vectors for annotations like "ui_min"
 - Allow UI variable category to be closed by default
 - Change default keys to: "Home" for UI, "Insert"/"End" for effect toggle?
 - Put Configuration/Performance mode option next to reload button on home page
 - Add config option to change font TTF file
-- Enable optional HLSL/GLSL shader dumping in release builds. Separate this feature into a commandline tool in the future.
+- ~Enable optional HLSL/GLSL shader dumping in release builds. Separate this feature into a commandline tool in the future.~ (https://github.com/crosire/reshade/tree/codegen)
 - Allow combo box elements to have custom values instead of the fixed index assignment
 - Support radio button controls and sliders
 - Display little info about every effect
 - Detect ALT-TAB and try to avoid shader recompiles (only technically possible for DX11 and OpenGL)
-- Do not load disabled effects upon activation. Only Enabled and those on standby.
+- Do not load disabled effects upon activation. Only enabled and those on standby.
 - Allow seperate sets of preprocessor defines for each effect. It should at least be possible to have to user select a texture to use with an effect.
 - Implement some sort of shader caching to avoid duplicates.
 - Support Vulkan
