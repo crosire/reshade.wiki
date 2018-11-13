@@ -9,7 +9,7 @@
 - Support radio button controls and sliders
 - Display little info about every effect
 - Detect ALT-TAB and try to avoid shader recompiles (only technically possible for DX11 and OpenGL)
-- Do not load disabled effects upon activation. Only enabled and those on standby.
+- ~Do not load disabled effects upon activation. Only enabled and those on standby.~
 - Allow seperate sets of preprocessor defines for each effect. It should at least be possible to have to user select a texture to use with an effect.
 - Implement some sort of shader caching to avoid duplicates.
 - Support Vulkan
