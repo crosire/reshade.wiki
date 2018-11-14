@@ -2,7 +2,7 @@
 - Allow vectors for annotations like "ui_min"
 - Allow UI variable category to be closed by default
 - Change default keys to: "Home" for UI, "Insert"/"End" for effect toggle?
-- Put Configuration/Performance mode option next to reload button on home page
+- ~Put Configuration/Performance mode option next to reload button on home page~
 - Add config option to change font TTF file
 - ~Enable optional HLSL/GLSL shader dumping in release builds. Separate this feature into a commandline tool in the future.~ (https://github.com/crosire/reshade/tree/codegen)
 - Allow combo box elements to have custom values instead of the fixed index assignment
