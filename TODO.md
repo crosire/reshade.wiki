@@ -16,4 +16,4 @@
 - Support DirectX 12
 - Port to Linux or Mac maybe?
 
-- Fix reshade hooking FiveM_ChromeBrowser? (https://forum.fivem.net/t/reshade-broken-in-latest-update/181984/13)
+- Fix reshade hooking FiveM_ChromeBrowser? (https://forum.fivem.net/t/reshade-broken-in-latest-update/181984)
