@@ -15,3 +15,5 @@
 - Support Vulkan
 - Support DirectX 12
 - Port to Linux or Mac maybe?
+
+- Fix reshade hooking FiveM_ChromeBrowser (?)
