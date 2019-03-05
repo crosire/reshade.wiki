@@ -3,11 +3,11 @@
 - Allow UI variable category to be closed by default
 - ~Change default keys to: "Home" for UI, "Insert"/"End" for effect toggle?~
 - ~Put Configuration/Performance mode option next to reload button on home page~
-- Add config option to change font TTF file
+- ~Add config option to change font TTF file~
 - ~Enable optional HLSL/GLSL shader dumping in release builds. Separate this feature into a commandline tool in the future.~ (https://github.com/crosire/reshade/tree/codegen)
 - Allow combo box elements to have custom values instead of the fixed index assignment
 - ~Support radio button controls and sliders~
-- Display little info about every effect
+- ~Display little info about every effect~ (via "ui_tooltip")
 - ~Detect ALT-TAB and try to avoid shader recompiles~ (not really necessary in DX11 and OpenGL)
 - ~Do not load disabled effects upon activation. Only enabled and those on standby.~
 - Allow seperate sets of preprocessor defines for each effect. It should at least be possible to have to user select a texture to use with an effect.
@@ -15,5 +15,3 @@
 - Support Vulkan
 - Support DirectX 12
 - Port to Linux or Mac maybe?
-
-- Fix reshade hooking FiveM_ChromeBrowser? (https://forum.fivem.net/t/reshade-broken-in-latest-update/181984)
