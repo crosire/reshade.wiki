@@ -13,5 +13,5 @@
 - Allow seperate sets of preprocessor defines for each effect. It should at least be possible to have to user select a texture to use with an effect.
 - Implement some sort of shader caching to avoid duplicates.
 - Support Vulkan
-- Support DirectX 12
+- ~Support DirectX 12~
 - Port to Linux or Mac maybe?
