@@ -1,4 +1,5 @@
 - Add macro so shader can check which back buffer format is used
+- Clear all textures when reloading effects
 - ~Show more precise frame time on screen (two digits after the decimal point)~ (fast changing numbers too distracting)
 - Allow vectors for annotations like "ui_min" (not supported by imgui)
 - Allow UI variable category to be closed by default
