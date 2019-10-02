@@ -2,7 +2,7 @@
 - Clear all textures when reloading effects
 - ~Show more precise frame time on screen (two digits after the decimal point)~ (fast changing numbers too distracting)
 - Allow vectors for annotations like "ui_min" (not supported by imgui)
-- Allow UI variable category to be closed by default
+- ~Allow UI variable category to be closed by default~
 - ~Change default keys to: "Home" for UI, "Insert"/"End" for effect toggle?~
 - ~Put Configuration/Performance mode option next to reload button on home page~
 - ~Add config option to change font TTF file~
@@ -14,6 +14,6 @@
 - ~Do not load disabled effects upon activation. Only enabled and those on standby.~
 - Allow seperate sets of preprocessor defines for each effect. It should at least be possible to have to user select a texture to use with an effect.
 - Implement some sort of shader caching to avoid duplicates.
-- Support Vulkan
+- ~Support Vulkan~
 - ~Support DirectX 12~
 - Port to Linux or Mac maybe?
